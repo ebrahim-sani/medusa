@@ -13,6 +13,11 @@ import sys
 import time
 from urllib.parse import urlparse
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Third-party imports
 import click
 import cmd2

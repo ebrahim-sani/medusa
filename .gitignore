@@ -1,4 +1,3 @@
-.vscode/
 dump/
 recipes/
 modules/private_modules/
@@ -9,3 +8,5 @@ vt.key
 
 *.apk
 *.jar
+config.bat
+node_modules
